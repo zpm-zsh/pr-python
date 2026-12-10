@@ -22,6 +22,12 @@ PR_PYTHON_SYMBOL=X
 run_hooks
 assert_match 'X 3\.12\.1$' "$(plain "$pr_python")" 'PR_PYTHON_SYMBOL set after load is used'
 
+PR_PYTHON_SYMBOL='%'
+run_hooks
+assert_match '%' "$(plain "$pr_python")" 'a literal % in the symbol is shown'
+assert_eq 0 "$(plain "$pr_python" | grep -c '%{')" 'a literal % does not open a prompt escape'
+PR_PYTHON_SYMBOL=X
+
 unset VIRTUAL_ENV
 run_hooks
 assert_eq '' "$pr_python" 'empty outside a virtualenv'

@@ -1,14 +1,12 @@
 # Plugin for ZSH who display Python info
 
-Plugin creates a global variable with NodeJS information that can be displayed in prompts.
+Plugin creates a global variable with Python information that can be displayed in prompts.
 
 ### Example
 
 ```sh
 PROMPT='$pr_python ...REST OF PROMPT'
 ```
-
-This plugin made to be fast. It runs in background and update information only if need.
 
 ## Installation
 

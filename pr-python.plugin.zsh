@@ -3,6 +3,8 @@
 0="${${ZERO:-${0:#$ZSH_ARGZERO}}:-${(%):-%N}}"
 0="${${(M)0:#/*}:-$PWD/$0}"
 
+if (( $+functions[zpm] )); then zpm load zpm-zsh/colors; fi
+
 : ${PR_PYTHON_SYMBOL:=''}
 
 typeset -g pr_python=''
@@ -28,7 +30,7 @@ function _pr_python() {
     _pr_python_key=$key
   fi
 
-  pr_python=" %{${c[blue]}${c[bold]}%}${PR_PYTHON_SYMBOL}%{${c[reset]}%} %{${c[blue]}${c[bold]}%}$_pr_python_version%{${c[reset]}%}"
+  pr_python=" %{${c[blue]}${c[bold]}%}${PR_PYTHON_SYMBOL//\%/%%}%{${c[reset]}%} %{${c[blue]}${c[bold]}%}$_pr_python_version%{${c[reset]}%}"
 }
 
 autoload -Uz add-zsh-hook

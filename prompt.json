@@ -28,14 +28,7 @@
       "description": "Inside a virtualenv: symbol and interpreter version in blue.",
       "sample": [
         {
-          "text": " {PR_PYTHON_SYMBOL}",
-          "style": [
-            "blue",
-            "bold"
-          ]
-        },
-        {
-          "text": " 3.12.1",
+          "text": "{PR_PYTHON_SYMBOL} 3.12.1",
           "style": [
             "blue",
             "bold"

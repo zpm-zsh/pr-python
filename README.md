@@ -8,6 +8,14 @@ Plugin creates a global variable with Python information that can be displayed i
 PROMPT='$pr_python ...REST OF PROMPT'
 ```
 
+## Settings
+
+Set these before the prompt is drawn; they are read on every prompt.
+
+| Variable | Default | Description |
+|---|---|---|
+| `PR_PYTHON_SYMBOL` | `` | Symbol before the Python version |
+
 ## Installation
 
 ### This plugin depends on [zsh-helpres](https://github.com/zpm-zsh/helpers) and [zsh-colors](https://github.com/zpm-zsh/colors)

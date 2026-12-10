@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-python",
+  "name": "Python",
+  "description": "Python version, shown inside an active virtualenv.",
+  "target": "segment",
+  "variable": "pr_python",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors",
+      "zpm-zsh/helpers"
+    ],
+    "commands": [
+      "python"
+    ]
+  },
+  "settings": {
+    "PR_PYTHON_SYMBOL": {
+      "type": "string",
+      "default": "",
+      "description": "Symbol before the Python version."
+    }
+  },
+  "variants": [
+    {
+      "id": "version",
+      "description": "Inside a virtualenv: symbol and interpreter version in blue.",
+      "sample": [
+        {
+          "text": " {PR_PYTHON_SYMBOL}",
+          "style": [
+            "blue",
+            "bold"
+          ]
+        },
+        {
+          "text": " 3.12.1",
+          "style": [
+            "blue",
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden",
+      "description": "No virtualenv is active.",
+      "sample": []
+    }
+  ]
+}

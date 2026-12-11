@@ -25,6 +25,9 @@
     {
       "id": "version",
       "description": "Inside a virtualenv: symbol and interpreter version in blue.",
+      "when": {
+        "envs": "venv"
+      },
       "sample": [
         {
           "text": "{PR_PYTHON_SYMBOL} 3.12.1",
